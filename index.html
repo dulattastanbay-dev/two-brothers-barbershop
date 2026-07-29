@@ -41,6 +41,7 @@
   "description": "Барбершоп на Ауэзова 167, Алматы. Мужские стрижки, фейды, борода, королевское бритьё.",
   "image": "https://dulattastanbay-dev.github.io/two-brothers-barbershop/og.svg",
   "url": "https://dulattastanbay-dev.github.io/two-brothers-barbershop/",
+  "sameAs": ["https://instagram.com/two_brothers_kz", "https://2gis.kz/almaty/firm/70000001036179406"],
   "telephone": "+77474412345",
   "priceRange": "₸₸",
   "paymentAccepted": "Наличные, Kaspi, карта",
@@ -140,6 +141,8 @@
   .master p{color:var(--bone-60);max-width:34ch}
   .master ul{margin-top:1.2rem;padding-left:1.1rem;color:var(--bone-60);font-size:.94rem}
   .master li{margin-bottom:.3rem}
+  .masters{padding:clamp(2rem,5vw,3.4rem) 0;border-bottom:1px solid var(--hair)}
+  .masters .master p{max-width:60ch}
 
   /* отзывы */
   .reviews-band{border-bottom:1px solid var(--hair)}
@@ -150,6 +153,8 @@
   .review .stars{color:var(--brass);letter-spacing:.15em;font-size:.85rem;margin-bottom:.7rem}
   .review p{color:var(--bone)}
   .review cite{display:block;margin-top:.9rem;font-style:normal;font-family:'Roboto Mono',monospace;font-size:.72rem;letter-spacing:.08em;color:var(--bone-60)}
+  .review cite a{color:var(--brass);text-decoration:none;border-bottom:1px solid transparent}
+  .review cite a:hover{border-bottom-color:currentColor}
 
   /* merge: две колонки сходятся */
   .merge{
@@ -231,42 +236,30 @@
   </div>
 </div>
 
-<div class="split">
-  <div class="pane master">
-    <div class="role">Мастер</div>
-    <h3>Первый</h3>
-    <p>Классика и работа ножницами. Берёт длинные стрижки и всё, где нужна форма, а не длина.</p>
+<section class="masters" aria-labelledby="masters-h">
+  <div class="wrap master">
+    <div class="role">Мастера</div>
+    <h3 id="masters-h">Что умеют в кресле</h3>
+    <p>Работаем и с классикой, и с современными фейдами. Ножничные стрижки, где важна форма, оформление бороды опасной бритвой, королевское бритьё с горячим полотенцем, камуфляж седины. На запись можно попросить конкретного мастера — по имени.</p>
     <ul>
-      <li>Ножничные стрижки</li>
-      <li>Укладка под форму головы</li>
-      <li>Камуфляж седины</li>
-    </ul>
-  </div>
-
-  <div class="pane master">
-    <div class="role">Мастер</div>
-    <h3>Второй</h3>
-    <p>Фейды и борода. Опасная бритва, горячее полотенце, чёткие линии.</p>
-    <ul>
+      <li>Ножничные стрижки и укладка под форму головы</li>
       <li>Skin fade и все переходы</li>
-      <li>Оформление бороды</li>
-      <li>Королевское бритьё</li>
+      <li>Оформление бороды, опасная бритва</li>
+      <li>Королевское бритьё, камуфляж седины</li>
     </ul>
   </div>
-</div>
+</section>
 
 <section class="pane reviews-band" aria-labelledby="rev-h">
   <div class="kicker" id="rev-h">Отзывы</div>
   <div class="reviews">
     <blockquote class="review">
-      <div class="stars" aria-label="5 из 5">★★★★★</div>
-      <p>«Хожу только сюда третий год. Фейд держит форму до следующей записи, линии чёткие. По времени никогда не задерживают.»</p>
-      <cite>— Арман</cite>
+      <p>«Стригусь на протяжении 2-3 лет, никаких проблем, в помещение играет приятная музыка и там всегда чисто.»</p>
+      <cite>— Максим Ким · <a href="https://2gis.kz/almaty/firm/70000001036179406/tab/reviews" target="_blank" rel="noopener">отзыв с 2ГИС</a></cite>
     </blockquote>
     <blockquote class="review">
-      <div class="stars" aria-label="5 из 5">★★★★★</div>
-      <p>«Королевское бритьё с горячим полотенцем — отдельный ритуал. Записался один раз, теперь только к ним.»</p>
-      <cite>— Ержан</cite>
+      <p>«Приятный интерьер, нет суеты, чисто, опрятно. Мастер Азиз аккуратно и профессионально постриг.»</p>
+      <cite>— Павел Гольдман · <a href="https://2gis.kz/almaty/firm/70000001036179406/tab/reviews" target="_blank" rel="noopener">отзыв с 2ГИС</a></cite>
     </blockquote>
   </div>
 </section>
@@ -290,8 +283,8 @@
   </dl>
   <footer>
     <div class="socials">
-      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://2gis.kz/almaty/search/улица Ауэзова 167" target="_blank" rel="noopener">2ГИС</a>
+      <a href="https://instagram.com/two_brothers_kz" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://2gis.kz/almaty/firm/70000001036179406" target="_blank" rel="noopener">2ГИС</a>
     </div>
     Демонстрационный макет. Имена мастеров, цены и фото заменяются на ваши перед публикацией.
   </footer>
